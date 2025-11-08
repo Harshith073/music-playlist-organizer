@@ -1,0 +1,49 @@
+{
+  "music_directories": [
+    "/home/user/Music",
+    "/media/music_library"
+  ],
+  "output_directories": {
+    "playlists": "./playlists",
+    "reports": "./reports"
+  },
+  "scan_settings": {
+    "recursive": true,
+    "supported_formats": [".mp3", ".flac", ".m4a", ".ogg", ".wav"]
+  },
+  "playlist_settings": {
+    "default_criterion": "genre",
+    "export_format": "m3u",
+    "extended_m3u": true,
+    "mood_mapping": {
+      "energetic": ["rock", "metal", "punk", "electronic", "dance", "edm", "techno"],
+      "calm": ["classical", "ambient", "jazz", "acoustic", "new age", "meditation"],
+      "happy": ["pop", "disco", "funk", "soul", "reggae"],
+      "melancholic": ["blues", "folk", "indie", "alternative"],
+      "party": ["hip hop", "rap", "dance", "house", "latin"]
+    }
+  },
+  "duplicate_detection": {
+    "check_by_hash": true,
+    "check_by_metadata": true,
+    "check_by_size": true,
+    "similarity_threshold": 0.8
+  },
+  "rename_settings": {
+    "default_pattern": "{artist} - {title}",
+    "dry_run_default": true,
+    "organize_by_artist": false,
+    "patterns": {
+      "artist_title": "{artist} - {title}",
+      "title_artist": "{title} - {artist}",
+      "track_title": "{track} - {title}",
+      "artist_album_title": "{artist} - {album} - {title}",
+      "track_artist_title": "{track} - {artist} - {title}"
+    }
+  },
+  "report_settings": {
+    "default_format": "json",
+    "include_charts": false,
+    "top_items_limit": 10
+  }
+}
